@@ -13,6 +13,9 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![MCP server](https://img.shields.io/badge/MCP-stdio-purple.svg)](#use-it-from-claude-desktop-or-cursor-mcp)
 [![Tests](https://github.com/tidybytetools/hash-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/hash-lite/actions/workflows/tests.yml)
+[![PyPI](https://img.shields.io/pypi/v/tidy-hash-lite)](https://pypi.org/project/tidy-hash-lite/)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/hash-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/hash-lite)
+[![Glama](https://glama.ai/mcp/servers/tidybytetools/hash-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/hash-lite)
 
 Free tool that hashes text or local files with SHA-256, SHA-1, MD5, and optional SHA-512. You get hex and Base64.
 
