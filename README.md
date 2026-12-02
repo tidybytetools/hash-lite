@@ -28,6 +28,7 @@ Also searched as: ES: hash SHA-256, suma de comprobación / PT: hash SHA-256 / D
 - **[Apify (no-install cloud version)](https://apify.com/tidybytetools/hash-checksum?ref=readme)** — $0.001 per unique input, plus a tiny start fee
 
 <!-- mcp-name: io.github.tidybytetools/hash-lite -->
+<!-- mcp-name: com.tidybytetools/hash-lite -->
 
 ## Before and after
 

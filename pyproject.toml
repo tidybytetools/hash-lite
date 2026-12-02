@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tidy-hash-lite"
-version = "1.0.2"
+version = "1.0.3"
 description = "Hash text or local files with SHA-256, SHA-1, MD5 and SHA-512. Hex and Base64. Local CLI and MCP server."
 readme = "README.md"
 license = "MIT"
@@ -32,8 +32,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/tidybytetools/hash-lite"
-Documentation = "https://github.com/tidybytetools/hash-lite#readme"
+Homepage = "https://tidybytetools.com/tools/hash-lite/"
+Documentation = "https://tidybytetools.com/tools/hash-lite/"
 Source = "https://github.com/tidybytetools/hash-lite"
 Issues = "https://github.com/tidybytetools/hash-lite/issues"
 Changelog = "https://github.com/tidybytetools/hash-lite/blob/main/CHANGELOG.md"
