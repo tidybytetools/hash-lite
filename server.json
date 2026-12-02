@@ -2,19 +2,28 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tidybytetools/hash-lite",
   "title": "hash-lite",
-  "description": "Hash text or files with SHA-256, SHA-1, MD5 and SHA-512, as hex or Base64. CLI and MCP server.",
+  "description": "Free SHA-256, SHA-1, MD5 and SHA-512 hashes of text or files. Hosted version on Apify.",
   "repository": {
     "url": "https://github.com/tidybytetools/hash-lite",
     "source": "github"
   },
-  "websiteUrl": "https://github.com/tidybytetools/hash-lite",
-  "version": "1.0.1",
+  "websiteUrl": "https://tidybytetools.github.io/tools/hash-lite/",
+  "version": "1.0.2",
+  "icons": [
+    {
+      "src": "https://tidybytetools.github.io/assets/img/mark-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "packages": [
     {
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "tidy-hash-lite",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
@@ -27,5 +36,24 @@
         }
       ]
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "publisher": "Tidy Byte Tools",
+      "pricing": "free",
+      "paidVersions": [
+        {
+          "platform": "Apify",
+          "name": "Hash & Checksum (pay per use)",
+          "url": "https://apify.com/tidybytetools/hash-checksum?ref=mcp-registry"
+        },
+        {
+          "platform": "API.market",
+          "name": "Tidy Byte Tools API (hash endpoint)",
+          "url": "https://api.market/store/tidy-byte-tools/tidy-byte-tools-api"
+        }
+      ],
+      "catalog": "https://tidybytetools.github.io/tools.json"
+    }
+  }
 }

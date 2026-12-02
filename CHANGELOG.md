@@ -2,7 +2,11 @@
 
 What changed in hash-lite, newest first.
 
-## 1.0.1 - unreleased
+## 1.0.2 - 2026-12-02
+
+- MCP Registry listing: plainer description, an icon, and links to the hosted paid version ([Apify](https://apify.com/tidybytetools/hash-checksum?ref=mcp-registry), [API.market](https://api.market/store/tidy-byte-tools/tidy-byte-tools-api)). No code changes.
+
+## 1.0.1 - 2026-11-17
 
 - The package is now named `tidy-hash-lite` on PyPI, because PyPI did not allow `hash-lite`. The Python module and the `hash-lite` command keep their names. A `tidy-hash-lite` command was added so `uvx tidy-hash-lite` works.
 - Shorter MCP Registry description.
