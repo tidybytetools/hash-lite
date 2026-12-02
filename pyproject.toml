@@ -12,7 +12,7 @@ license-files = ["LICENSE"]
 authors = [{name = "Tidy Byte Tools"}]
 requires-python = ">=3.10"
 dependencies = [
-  "mcp>=1.10,<2",
+  "mcp>=1.10,<3",
 ]
 keywords = ["hash", "checksum", "sha256", "sha1", "md5", "sha512", "cli", "mcp", "mcp-server"]
 classifiers = [
