@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tidybytetools/hash-lite",
   "title": "hash-lite",
-  "description": "Free SHA-256, SHA-1, MD5 and SHA-512 hashes of text or files. Hosted version on Apify.",
+  "description": "Free file and text hashes, local. Use it when you ask: What is the SHA-256 of this file?",
   "repository": {
     "url": "https://github.com/tidybytetools/hash-lite",
     "source": "github"
@@ -53,7 +53,22 @@
           "url": "https://api.market/store/tidy-byte-tools/tidy-byte-tools-api"
         }
       ],
-      "catalog": "https://tidybytetools.com/tools.json"
+      "catalog": "https://tidybytetools.com/tools.json",
+      "category": "developer-tools",
+      "keywords": [
+        "checksum",
+        "developer-tools",
+        "file-hash",
+        "hash",
+        "hashing",
+        "md5",
+        "sha1",
+        "sha256",
+        "sha512",
+        "utilities"
+      ],
+      "install": "claude mcp add hash-lite -- uvx --from tidy-hash-lite hash-lite mcp",
+      "use_when": "What is the SHA-256 of this file?"
     }
   }
 }
