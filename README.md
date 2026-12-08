@@ -30,7 +30,7 @@ Also searched as: ES: hash SHA-256, suma de comprobación / PT: hash SHA-256 / D
 
 ## Links
 
-- **[Website](https://tidybytetools.com/tools/hash-lite/)** — product page with options
+- **[Website](https://tidybytetools.com/tools/hash-lite/?utm_source=github&utm_medium=readme&utm_campaign=hash-lite)** — product page with options
 - **[Apify (no-install cloud version)](https://apify.com/tidybytetools/hash-checksum?ref=readme)** — $0.001 per unique input, plus a tiny start fee
 
 <!-- mcp-name: io.github.tidybytetools/hash-lite -->
