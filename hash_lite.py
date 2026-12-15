@@ -15,7 +15,7 @@ import hashlib
 import json
 import sys
 
-__version__ = "1.0.3"
+__version__ = "1.1.0"
 APIFY_URL = "https://apify.com/tidybytetools/hash-checksum"
 PRO_LINE = f"Need it at scale or from an AI agent? Use the Apify version: {APIFY_URL}"
 
@@ -84,15 +84,23 @@ def hash_file_bytes(data: bytes, algorithms=None, include_base64: bool = True) -
     return rec
 
 
+MCP_HELP = 'The MCP server needs the optional "mcp" package. Install it with:  pip install "tidy-hash-lite[mcp]"'
+
+
 def run_mcp():
-    """Start the stdio MCP server (needs the mcp package, which pip installs for you)."""
+    """Start the stdio MCP server (needs the optional mcp extra)."""
     try:
         import hash_lite_mcp
     except ImportError as e:
-        print(f"error: the MCP server needs the mcp package ({e}). Run: pip install tidy-hash-lite", file=sys.stderr)
+        print(f"error: {MCP_HELP}\n({e})", file=sys.stderr)
         return 1
     hash_lite_mcp.main()
     return 0
+
+
+def mcp_main():
+    """Entry point for the hash-lite-mcp command: a friendly message if the mcp extra is missing."""
+    return run_mcp()
 
 
 def main(argv=None):

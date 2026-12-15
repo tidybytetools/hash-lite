@@ -14,7 +14,7 @@
 
 **One-line install:** `pipx install tidy-hash-lite` (or `pip install tidy-hash-lite`). Hosted runs are pay per use on Apify. Apify's free plan includes monthly credit, enough to try it.
 
-**Install in Claude Code:** `claude mcp add hash-lite -- uvx --from tidy-hash-lite hash-lite mcp`  
+**Install in Claude Code:** `claude mcp add hash-lite -- uvx --from "tidy-hash-lite[mcp]" hash-lite-mcp`  
 **Use it when you ask:** "What is the SHA-256 of this file?"
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/hash-lite/blob/main/LICENSE)
@@ -73,7 +73,7 @@ pipx install tidy-hash-lite
 
 The PyPI name is `tidy-hash-lite`. The command is still `hash-lite` (and `tidy-hash-lite` works too).
 
-Or just download `hash_lite.py` and run it with `python3`. That one file uses only Python's standard library. (Installing with pip also adds the `mcp` package, which the MCP server needs.)
+Or just download `hash_lite.py` and run it with `python3`. That one file uses only Python's standard library. The MCP server is optional: add the extra with `pip install "tidy-hash-lite[mcp]"`.
 
 ## Use it
 
@@ -117,12 +117,12 @@ When you run it in a terminal it prints one short line about the Apify version t
 
 ## Use it from Claude Desktop or Cursor (MCP)
 
-There is a small free MCP server built in. It gives your AI app two tools. Both only read. They never write or change files, and they never use the internet. It needs [uv](https://docs.astral.sh/uv/).
+There is a small free MCP server (it needs the `mcp` extra: `pip install "tidy-hash-lite[mcp]"`, or just use the `uvx` command below). It gives your AI app two tools. Both only read. They never write or change files, and they never use the internet. It needs [uv](https://docs.astral.sh/uv/).
 
 Run it by hand to check it starts (it waits quietly for an app to talk to it):
 
 ```
-uvx --from tidy-hash-lite hash-lite mcp
+uvx --from "tidy-hash-lite[mcp]" hash-lite-mcp
 ```
 
 Claude Desktop (`claude_desktop_config.json`) or Cursor (`~/.cursor/mcp.json`):
@@ -138,7 +138,7 @@ Claude Desktop (`claude_desktop_config.json`) or Cursor (`~/.cursor/mcp.json`):
 }
 ```
 
-`uvx --from tidy-hash-lite hash-lite-mcp` starts the same server.
+`uvx --from "tidy-hash-lite[mcp]" hash-lite-mcp` starts the same server.
 
 Tools:
 
@@ -152,7 +152,7 @@ Tools:
 - **Use when:** you need a SHA-256, SHA-1, MD5 or SHA-512 checksum of text or a local file.
 - **Don't use when:** you need to fetch a file from a URL, look a hash up in a malware list, or the file is bigger than 5 MB in MCP. Use the Apify version for URL and large-file jobs.
 - **Input:** text on stdin (UTF-8) or a file path (raw bytes). Optional `--algorithms sha256,sha1,md5,sha512` and `--no-base64`.
-- **MCP:** `uvx --from tidy-hash-lite hash-lite mcp` gives two read-only tools, `hash_text` and `hash_file`.
+- **MCP:** `uvx --from "tidy-hash-lite[mcp]" hash-lite-mcp` gives two read-only tools, `hash_text` and `hash_file`.
 - **Output:** with `--json`, one object: `{"ok": true, "bytes": 11, "sha256": "...", ...}`. On error `ok` is false. Exit code 0 ok, 1 error.
 - Hint lines go to stderr only, and only in a terminal, so stdout is always clean JSON. See also [`llms.txt`](https://github.com/tidybytetools/hash-lite/blob/main/llms.txt).
 
