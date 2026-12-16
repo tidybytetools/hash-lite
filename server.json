@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.tidybytetools/hash-lite",
+  "name": "com.tidybytetools/hash-lite",
   "title": "hash-lite",
   "description": "Free file and text hashes, local. Use it when you ask: What is the SHA-256 of this file?",
   "repository": {
