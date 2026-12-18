@@ -25,6 +25,8 @@
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/tidybytetools/hash-lite/badge)](https://scorecard.dev/viewer/?uri=github.com/tidybytetools/hash-lite)
 [![Glama](https://glama.ai/mcp/servers/tidybytetools/hash-lite/badges/score.svg)](https://glama.ai/mcp/servers/tidybytetools/hash-lite)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tidybytetools-hash-lite-1d1543b7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tidybytetools-hash-lite-1d1543b7)
+
 Free tool that hashes text or local files with SHA-256, SHA-1, MD5, and optional SHA-512. You get hex and Base64.
 
 Need it at scale in the cloud? The pay-per-use [File & Text Hash Checker](https://apify.com/tidybytetools/hash-checksum?ref=readme) on Apify costs $0.001 per unique input (plus a tiny start fee). This free local tool is the one you can use on your own computer.
